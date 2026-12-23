@@ -765,3 +765,11 @@ table, .time-chip, .timeline .ticks, .score-ring span, .pd-row, .good-day b, .wi
 .privacy-banner p { margin: 0; flex: 1; font-size: 0.92rem; }
 .privacy-banner .cta { flex: none; }
 @media (max-width: 560px) { .privacy-banner { flex-direction: column; align-items: stretch; bottom: 0.5rem; } }
+
+/* "What is Jyotisham?" guide (owner request 2026-12-22). */
+.jyotisham-guide { max-width: 52rem; }
+.jyotisham-guide section { margin-top: 2rem; }
+.jyotisham-guide table th[scope="row"] { white-space: nowrap; vertical-align: top; }
+.jyotisham-guide .guide-steps { display: grid; gap: 0.5rem; padding-left: 1.4rem; }
+.jyotisham-guide ul { display: grid; gap: 0.4rem; }
+.guide-link { margin-top: 1rem; }
